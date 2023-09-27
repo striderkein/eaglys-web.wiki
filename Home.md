@@ -39,7 +39,7 @@ npx ts-migrate migrate ./
 
 ### resolve errors
 
-💪 
+💪 あとは自力でガンバレ ❗ 
 
 ## interface OR type
 https://zenn.dev/luvmini511/articles/6c6f69481c2d17
